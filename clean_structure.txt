@@ -1,0 +1,98 @@
+.
+├── Makefile
+├── README.md
+├── apps
+│   ├── api
+│   │   ├── Dockerfile
+│   │   ├── package.json
+│   │   ├── src
+│   │   │   ├── app.ts
+│   │   │   ├── middleware
+│   │   │   ├── plugins
+│   │   │   ├── routes
+│   │   │   ├── server.ts
+│   │   │   ├── services
+│   │   │   ├── utils
+│   │   │   └── workers
+│   │   └── tsconfig.json
+│   ├── mobile-driver
+│   │   ├── lib
+│   │   │   ├── constants
+│   │   │   ├── main.dart
+│   │   │   ├── models
+│   │   │   ├── screens
+│   │   │   ├── services
+│   │   │   └── widgets
+│   │   ├── pubspec.yaml
+│   │   └── test
+│   │       └── widget_test.dart
+│   ├── mobile-parent
+│   │   ├── package.json
+│   │   └── src
+│   │       ├── __tests__
+│   │       ├── app
+│   │       ├── assets
+│   │       ├── components
+│   │       ├── constants
+│   │       ├── hooks
+│   │       ├── lib
+│   │       ├── navigation
+│   │       ├── screens
+│   │       └── stores
+│   ├── mobile-teacher
+│   │   ├── package.json
+│   │   └── src
+│   │       ├── __tests__
+│   │       ├── constants
+│   │       ├── lib
+│   │       ├── screens
+│   │       └── stores
+│   └── web-admin
+│       ├── Dockerfile
+│       ├── next-env.d.ts
+│       ├── next.config.js
+│       ├── package.json
+│       ├── src
+│       │   ├── app
+│       │   ├── components
+│       │   ├── hooks
+│       │   ├── lib
+│       │   ├── middleware.ts
+│       │   └── types
+│       └── tsconfig.json
+├── clean_structure.txt
+├── docker-compose.yml
+├── mosquitto
+│   └── config
+│       └── mosquitto.conf
+├── package-lock.json
+├── package.json
+├── packages
+│   ├── config
+│   │   ├── package.json
+│   │   ├── src
+│   │   │   ├── env.ts
+│   │   │   ├── index.ts
+│   │   │   └── strings.ts
+│   │   └── tsconfig.json
+│   ├── db
+│   │   ├── package.json
+│   │   └── prisma
+│   │       ├── schema.prisma
+│   │       └── seed.ts
+│   ├── types
+│   │   ├── package.json
+│   │   ├── src
+│   │   │   └── index.ts
+│   │   └── tsconfig.json
+│   └── utils
+│       ├── package.json
+│       ├── src
+│       │   ├── helpers.ts
+│       │   └── index.ts
+│       └── tsconfig.json
+├── structure.txt
+├── tsconfig.base.json
+└── turbo.json
+
+55 directories, 41 files
